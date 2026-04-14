@@ -23,3 +23,7 @@ insta = { version = "1", features = ["redactions", "yaml", "filters"] }
 [[bin]]
 name = "ge-healthcare-muse-cli"
 path = "src/bin/main.rs"
+
+[[test]]
+name = "muse"
+path = "tests/muse/mod.rs"
