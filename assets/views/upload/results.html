@@ -1,0 +1,56 @@
+<div class="results-section">
+    <h2>Patient Demographics</h2>
+    <table>
+        <tr><th>Name</th><td>{{ patient_name }}</td></tr>
+        <tr><th>Patient ID</th><td>{{ patient_id }}</td></tr>
+        <tr><th>Age</th><td>{{ patient_age }}</td></tr>
+        <tr><th>Gender</th><td>{{ patient_gender }}</td></tr>
+    </table>
+</div>
+
+<div class="results-section">
+    <h2>Test Information</h2>
+    <table>
+        <tr><th>Date</th><td>{{ acquisition_date }}</td></tr>
+        <tr><th>Time</th><td>{{ acquisition_time }}</td></tr>
+        <tr><th>Location</th><td>{{ site_name }}</td></tr>
+        <tr><th>Device</th><td>{{ acquisition_device }}</td></tr>
+    </table>
+</div>
+
+<div class="results-section">
+    <h2>Measurements</h2>
+    <table>
+        <tr><th>Ventricular Rate</th><td>{{ ventricular_rate }} bpm</td></tr>
+        <tr><th>Atrial Rate</th><td>{{ atrial_rate }} bpm</td></tr>
+        <tr><th>PR Interval</th><td>{{ pr_interval }} ms</td></tr>
+        <tr><th>QRS Duration</th><td>{{ qrs_duration }} ms</td></tr>
+        <tr><th>QT Interval</th><td>{{ qt_interval }} ms</td></tr>
+        <tr><th>QTc</th><td>{{ qt_corrected }} ms</td></tr>
+        <tr><th>P Axis</th><td>{{ p_axis }}°</td></tr>
+        <tr><th>R Axis</th><td>{{ r_axis }}°</td></tr>
+        <tr><th>T Axis</th><td>{{ t_axis }}°</td></tr>
+    </table>
+</div>
+
+{% if diagnosis_texts | length > 0 %}
+<div class="results-section" x-data="{ open: true }">
+    <h2 @click="open = !open" style="cursor: pointer;">
+        Diagnosis <span x-text="open ? '▼' : '▶'"></span>
+    </h2>
+    <ul class="diagnosis-list" x-show="open">
+        {% for text in diagnosis_texts %}
+        <li>{{ text }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
+
+<div class="results-section" x-data="{ open: true }">
+    <h2 @click="open = !open" style="cursor: pointer;">
+        12-Lead ECG Waveforms <span x-text="open ? '▼' : '▶'"></span>
+    </h2>
+    <div x-show="open">
+        {{ ecg_grid_html | safe }}
+    </div>
+</div>
