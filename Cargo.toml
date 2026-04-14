@@ -1,0 +1,25 @@
+[package]
+name = "ge-healthcare-muse-full-stack-with-rust-axum-loco-htmx-alpine"
+version = "0.1.0"
+edition = "2024"
+default-run = "ge-healthcare-muse-cli"
+
+[dependencies]
+loco-rs = { version = "0.16", default-features = false, features = ["cli"] }
+ge-healthcare-muse = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", default-features = false, features = ["rt-multi-thread"] }
+async-trait = "0.1"
+axum = "0.8"
+tracing = "0.1"
+
+[dev-dependencies]
+loco-rs = { version = "0.16", default-features = false, features = ["cli", "testing"] }
+assertables = "9.8"
+serial_test = "3"
+insta = { version = "1", features = ["redactions", "yaml", "filters"] }
+
+[[bin]]
+name = "ge-healthcare-muse-cli"
+path = "src/bin/main.rs"
