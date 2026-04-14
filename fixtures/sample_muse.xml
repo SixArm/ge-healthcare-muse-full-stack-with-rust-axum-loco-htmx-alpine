@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RestingECG>
+  <PatientDemographics>
+    <PatientID>ECG-2026-001</PatientID>
+    <PatientLastName>Doe</PatientLastName>
+    <PatientFirstName>John</PatientFirstName>
+    <PatientAge>55 Years</PatientAge>
+    <DateofBirth>01-15-1971</DateofBirth>
+    <Gender>MALE</Gender>
+    <Race>UNSPECIFIED</Race>
+  </PatientDemographics>
+  <TestDemographics>
+    <DataType>RESTING</DataType>
+    <Site>1</Site>
+    <SiteName>Cardiology Lab</SiteName>
+    <AcquisitionDevice>MUSE-CART-001</AcquisitionDevice>
+    <Status>CONFIRMED</Status>
+    <AcquisitionDate>01-15-2026</AcquisitionDate>
+    <AcquisitionTime>14:30:00</AcquisitionTime>
+    <AcquisitionSoftwareVersion>1.0.0</AcquisitionSoftwareVersion>
+  </TestDemographics>
+  <Diagnosis>
+    <DiagnosisStatement>
+      <StmtFlag>ENDSLINE</StmtFlag>
+      <StmtText>Normal sinus rhythm</StmtText>
+    </DiagnosisStatement>
+    <DiagnosisStatement>
+      <StmtFlag>ENDSLINE</StmtFlag>
+      <StmtText>Normal ECG</StmtText>
+    </DiagnosisStatement>
+  </Diagnosis>
+  <RestingECGMeasurements>
+    <VentricularRate>72</VentricularRate>
+    <AtrialRate>72</AtrialRate>
+    <PRInterval>162</PRInterval>
+    <QRSDuration>88</QRSDuration>
+    <QTInterval>394</QTInterval>
+    <QTCorrected>412</QTCorrected>
+    <PAxis>60</PAxis>
+    <RAxis>45</RAxis>
+    <TAxis>30</TAxis>
+  </RestingECGMeasurements>
+  <Waveform>
+    <WaveformType>Rhythm</WaveformType>
+    <NumberOfLeads>12</NumberOfLeads>
+    <SampleType>SHORT</SampleType>
+    <SampleBase>500</SampleBase>
+  </Waveform>
+</RestingECG>
