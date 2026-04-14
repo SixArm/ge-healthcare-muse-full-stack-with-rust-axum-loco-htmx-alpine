@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}GE HealthCare MUSE — Upload ECG{% endblock %}
+
+{% block content %}
+<h1>GE HealthCare MUSE</h1>
+
+<div class="intro">
+    <p>
+        GE HealthCare MUSE is a cardiology information system that manages ECG
+        (electrocardiogram) data. MUSE stores, retrieves, and analyzes resting
+        12-lead ECG recordings in XML format, capturing patient demographics,
+        test information, diagnostic statements, measurements, and full
+        waveform data for all 12 leads.
+    </p>
+</div>
+
+<div class="upload-form" x-data="{ fileName: '' }">
+    <h2>Upload a MUSE XML File</h2>
+    <form hx-post="/upload" hx-target="#results" hx-encoding="multipart/form-data">
+        <div>
+            <input
+                type="file"
+                name="file"
+                accept=".xml"
+                @change="fileName = $event.target.files[0]?.name || ''"
+            >
+        </div>
+        <div class="file-preview" x-show="fileName" x-text="'Selected: ' + fileName"></div>
+        <div style="margin-top: 1rem;">
+            <button type="submit">Upload a file</button>
+            <span class="htmx-indicator">Uploading...</span>
+        </div>
+    </form>
+</div>
+
+<div id="results"></div>
+{% endblock %}

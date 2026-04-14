@@ -1,4 +1,9 @@
-use loco_rs::prelude::*;
+use loco_rs::{
+    controller::views::{engines::TeraView, ViewEngine},
+    prelude::*,
+};
+
+use crate::views;
 
 pub fn routes() -> Routes {
     Routes::new()
@@ -6,6 +11,6 @@ pub fn routes() -> Routes {
         .add("/", get(index))
 }
 
-async fn index() -> Result<Response> {
-    format::html("<h1>GE HealthCare MUSE</h1>")
+async fn index(ViewEngine(v): ViewEngine<TeraView>) -> Result<impl IntoResponse> {
+    views::home::index(v)
 }
