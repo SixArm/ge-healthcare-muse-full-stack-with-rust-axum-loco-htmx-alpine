@@ -10,7 +10,7 @@ server:
   middlewares:
     static:
       enable: true
-      must_exist: true
+      must_exist: false
       precompressed: false
       folder:
         uri: "/static"

@@ -42,7 +42,7 @@
   </RestingECGMeasurements>
   <Waveform>
     <WaveformType>Rhythm</WaveformType>
-    <NumberOfLeads>12</NumberOfLeads>
+    <NumberofLeads>12</NumberofLeads>
     <SampleType>SHORT</SampleType>
     <SampleBase>500</SampleBase>
   </Waveform>

@@ -1130,6 +1130,7 @@ dependencies = [
  "assertables",
  "async-trait",
  "axum",
+ "axum-test",
  "ge-healthcare-muse",
  "insta",
  "loco-rs",

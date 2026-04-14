@@ -19,6 +19,7 @@ loco-rs = { version = "0.16", default-features = false, features = ["cli", "test
 assertables = "9.8"
 serial_test = "3"
 insta = { version = "1", features = ["redactions", "yaml", "filters"] }
+axum-test = "17"
 
 [[bin]]
 name = "ge-healthcare-muse-cli"
@@ -27,3 +28,7 @@ path = "src/bin/main.rs"
 [[test]]
 name = "muse"
 path = "tests/muse/mod.rs"
+
+[[test]]
+name = "requests"
+path = "tests/requests/mod.rs"
