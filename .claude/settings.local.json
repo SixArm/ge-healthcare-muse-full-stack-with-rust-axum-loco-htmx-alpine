@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "WebFetch(domain:docs.rs)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:loco.rs)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh api:*)",
+      "Bash(cargo build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(cargo test:*)",
+      "Bash(git:*)",
+      "Bash(cargo metadata:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(cargo tree:*)",
+      "Bash(ls:*)",
+      "Bash(cargo clippy:*)"
+    ]
+  }
+}
